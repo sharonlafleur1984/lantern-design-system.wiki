@@ -4,7 +4,7 @@
 
 ## What is Lantern?
 
-A design system foundation with lighter themes on top that can be used to customize a webpage. Foundational work from one theme flows into the others. Making it faster to produce consistent and accessible custom code.
+One design system with one solid base, and lighter themes on top that can still change the whole look. What I learn building one theme flows into the others. That makes every product faster to build, more consistent and accessible by default.
 
 Each theme is named after a type of light.
 
