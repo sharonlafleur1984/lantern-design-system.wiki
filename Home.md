@@ -21,11 +21,6 @@ Each theme is named after a type of light.
 *   **Component Library** Storybook is live with 19 component pages and a Settings pattern, all built on React Aria. 
 *   **Uability** Installing gets lighter from v0.4.0.** Apps install a small release file instead of the whole repo.
 
-## What's next for Lantern
-
-The [component page template](https://github.com/sharonlafleur1984/lantern-design-system/milestone/7) is done.
-
-*   **More components** ([#86](https://github.com/sharonlafleur1984/lantern-design-system/issues/86)).
 
 ## Links
 
